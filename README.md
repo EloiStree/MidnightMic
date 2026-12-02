@@ -1,7 +1,8 @@
 
 ```
-git clone --recursive https://github.com/EloiStree/CodeLabTV.git
-cd CodeLabTV
+git clone --recursive https://github.com/EloiStree/MidnightMic
+.git
+cd MidnightMic
 git submodule foreach 'git switch main'
 
 ```
