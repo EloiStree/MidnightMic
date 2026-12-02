@@ -1,3 +1,11 @@
+
+```
+git clone --recursive https://github.com/EloiStree/CodeLabTV.git
+cd CodeLabTV
+git submodule foreach 'git switch main'
+
+```
+
 # Midnight Mic
 
 > Plug your phone's audio jack into an audio mixer and use it as a microphone and audio box, controllable via UDP.
@@ -12,3 +20,5 @@ The app is still in development, but it's coming soon!
 
 *(In the future, I might also experiment with an old concept called "Speechless Voice".*
 *The idea is simple: if you can say "yes" by clicking a button, you can communicate in any language in the world.)*
+
+
